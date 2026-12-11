@@ -1,27 +1,27 @@
 class Farma < Formula
   desc "Two-panel terminal file manager with an editor, archives and file previews"
   homepage "https://github.com/mpakus/farma"
-  version "0.26.0"
+  version "0.26.1"
 
   on_macos do
     on_arm do
-      url "https://github.com/mpakus/farma/releases/download/v0.26.0/farma-0.26.0-aarch64-apple-darwin.tar.gz"
-      sha256 "00954008d72622b616a7ae0133485624faf255b157f3dd8783ae230e59fb0a0f"
+      url "https://github.com/mpakus/farma/releases/download/v0.26.1/farma-0.26.1-aarch64-apple-darwin.tar.gz"
+      sha256 "5e6ccbb6a193bce3ad2126ebd1db4fb7b62cc8c3569333186f34021d49f2dcb9"
     end
     on_intel do
-      url "https://github.com/mpakus/farma/releases/download/v0.26.0/farma-0.26.0-x86_64-apple-darwin.tar.gz"
-      sha256 "c9c13099b44752790f4847bc5582ce946109a72c74f5ec3ba5e9406815be6444"
+      url "https://github.com/mpakus/farma/releases/download/v0.26.1/farma-0.26.1-x86_64-apple-darwin.tar.gz"
+      sha256 "940d52019f9bdafa5d052d76c56d93b54b5e70cdc2a73fb0f38c5b8bf7818983"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mpakus/farma/releases/download/v0.26.0/farma-0.26.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "f90032f4772e3de559ae9f7eba5b2843873249e446920dc3c4148716733980f9"
+      url "https://github.com/mpakus/farma/releases/download/v0.26.1/farma-0.26.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "09632da39b80bf9160ae6ac7e78426e5ffb7f9236b1e271dfbc0f73a9b5b3e27"
     end
     on_intel do
-      url "https://github.com/mpakus/farma/releases/download/v0.26.0/farma-0.26.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "c0cfda2ca160a48f991cb5fb78ac7477d6454fffeac3096350d1595b051945ea"
+      url "https://github.com/mpakus/farma/releases/download/v0.26.1/farma-0.26.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "e8af2154cbc6767f9ee28a100502719d1830b72296bb7ac774373867c4c28747"
     end
   end
 
