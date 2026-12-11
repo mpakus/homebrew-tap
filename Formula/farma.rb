@@ -1,27 +1,27 @@
 class Farma < Formula
   desc "Two-panel terminal file manager with an editor, archives and file previews"
   homepage "https://github.com/mpakus/farma"
-  version "0.25.0"
+  version "0.26.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/mpakus/farma/releases/download/v0.25.0/farma-0.25.0-aarch64-apple-darwin.tar.gz"
-      sha256 "3bf457f186f074e6fe609f0563ef097892b372aeb4ae1a960ea9658526ccf496"
+      url "https://github.com/mpakus/farma/releases/download/v0.26.0/farma-0.26.0-aarch64-apple-darwin.tar.gz"
+      sha256 "00954008d72622b616a7ae0133485624faf255b157f3dd8783ae230e59fb0a0f"
     end
     on_intel do
-      url "https://github.com/mpakus/farma/releases/download/v0.25.0/farma-0.25.0-x86_64-apple-darwin.tar.gz"
-      sha256 "e47fab17c14d949d8b22fd941878b157ad1819fe0f33ef67db25d377549eaf68"
+      url "https://github.com/mpakus/farma/releases/download/v0.26.0/farma-0.26.0-x86_64-apple-darwin.tar.gz"
+      sha256 "c9c13099b44752790f4847bc5582ce946109a72c74f5ec3ba5e9406815be6444"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mpakus/farma/releases/download/v0.25.0/farma-0.25.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "d85dd89b543bb8a9f0d2d7a961e1c21c6f1c10db7c84efc07f1de0823f63d0e5"
+      url "https://github.com/mpakus/farma/releases/download/v0.26.0/farma-0.26.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "f90032f4772e3de559ae9f7eba5b2843873249e446920dc3c4148716733980f9"
     end
     on_intel do
-      url "https://github.com/mpakus/farma/releases/download/v0.25.0/farma-0.25.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "f686cdaf7613f7549c2007186b665538c8c65a0cd47b4b7f39a6f4d3907d7793"
+      url "https://github.com/mpakus/farma/releases/download/v0.26.0/farma-0.26.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "c0cfda2ca160a48f991cb5fb78ac7477d6454fffeac3096350d1595b051945ea"
     end
   end
 
@@ -35,5 +35,6 @@ class Farma < Formula
   test do
     assert_equal "farma #{version}", shell_output("#{bin}/farma --version").strip
     assert_predicate pkgshare/"plugins/delimited/preview.py", :executable? if version >= "0.7.0"
+    assert_predicate pkgshare/"plugins/search-results/panel.sh", :executable? if version >= "0.26.0"
   end
 end
