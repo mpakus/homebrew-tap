@@ -1,27 +1,27 @@
 class Farma < Formula
   desc "Two-panel terminal file manager with an editor, archives and file previews"
   homepage "https://github.com/mpakus/farma"
-  version "0.41.0"
+  version "0.42.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/mpakus/farma/releases/download/v0.41.0/farma-0.41.0-aarch64-apple-darwin.tar.gz"
-      sha256 "b64a2854bfb34def2eab4bb42cd7445c80cea473ebdbb5dc76d0c94f606dd3a9"
+      url "https://github.com/mpakus/farma/releases/download/v0.42.0/farma-0.42.0-aarch64-apple-darwin.tar.gz"
+      sha256 "8a04233512c8d46921e4e026abd2cf4957acbc4d54430a83a9357fc95142a92b"
     end
     on_intel do
-      url "https://github.com/mpakus/farma/releases/download/v0.41.0/farma-0.41.0-x86_64-apple-darwin.tar.gz"
-      sha256 "c97bf56ad335f5dfd7e5178ba282c118f5ce8a80f6377d24ad5ca86481c4a490"
+      url "https://github.com/mpakus/farma/releases/download/v0.42.0/farma-0.42.0-x86_64-apple-darwin.tar.gz"
+      sha256 "8cfe0946a55a798164497beafa7883938b1c3c30ab14da6f20462ec1fb14707b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mpakus/farma/releases/download/v0.41.0/farma-0.41.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "adada9083d146bedd554c6fed9f395480943b5aca75e36dbba210106ec38de7c"
+      url "https://github.com/mpakus/farma/releases/download/v0.42.0/farma-0.42.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "df9013f7cae73aec0e326ae949c2079277ac93bc4accfbd8b8f70bc875041847"
     end
     on_intel do
-      url "https://github.com/mpakus/farma/releases/download/v0.41.0/farma-0.41.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "39c84269ef37d2d41195eab67567d7a96b289a9b2d67570979fe89e105625ee3"
+      url "https://github.com/mpakus/farma/releases/download/v0.42.0/farma-0.42.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "8f29a9edd7e0822b91a92abd7f2bfcfbf261b815f94650928d62b8b44f9043de"
     end
   end
 
